@@ -32,9 +32,6 @@
         "orchestra/testbench": "^4.0",
         "phpunit/phpunit": "^8.0"
     },
-    "provide": {
-        "ext-imagick": "*"
-    },
     "repositories": [
         {
             "type": "composer",
